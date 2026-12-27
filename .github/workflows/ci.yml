@@ -33,6 +33,9 @@ jobs:
             { version: "4.0", gemfile: activerecord_8 },
             { version: "4.0", gemfile: activerecord_8_1 },
             { version: "4.0", gemfile: activerecord_main },
+            { version: "4.1", gemfile: activerecord_8 },
+            { version: "4.1", gemfile: activerecord_8_1 },
+            { version: "4.1", gemfile: activerecord_main },
           ]
     env:
       BUNDLE_GEMFILE: ${{ github.workspace }}/gemfiles/${{ matrix.ruby.gemfile }}.gemfile

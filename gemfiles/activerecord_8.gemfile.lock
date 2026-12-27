@@ -211,4 +211,4 @@ DEPENDENCIES
   sqlite3 (~> 2.9)
 
 BUNDLED WITH
-  4.1.0
+  4.1.4
