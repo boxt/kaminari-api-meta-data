@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: daily
+    # Include indirect dependencies, which Dependabot skips by default
+    allow:
+      - dependency-type: "all"
     groups:
       ruby-dependencies:
         update-types:
